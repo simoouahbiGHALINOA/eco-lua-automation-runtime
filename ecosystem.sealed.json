@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-lua-automation-runtime",
+  "iv": "7slZAGCiwzvk3iCw",
+  "authTag": "E1_CHzIwQJXRvhLbNk6dMw",
+  "ciphertext": "q7sxcNnSPOYuvcMWKkgHtZKKMiy_HcEdKvI8-DMlrCYfEQLP7UzglK7jfMPIdhWnLg3DPb1f2ua6Hf77XnwvahorcQZAniPGm8gdYH3YZI5UUvx3lwqfrKruScal93QBmWkx1btUzMnO1cVs2jkY4z2zVaFHEhOnjKWLihbkE_hkiNSalZi0aCaMoN5qbRX9aP6ZV7viQ7KwIbztVWE1tOrFMIoWqSX5TZ6VXFl4UU4fv1NGyMkmKrrL-rZe5bOGauFH6808frpBmUIIatPT98QfkMMDrDSpmqw1c_Krp_Ag5nXaF65q1rTLftWYbR0bfHS1F4A2Rps3z-HSOpYrsr0tj3aRUoGaRtaxpunVsqI-y5Ac4MlZhEFXu1DtaOUrtVpHYwv7Q03L9eEdysO8Q-D9LCwvNuISZ3mavs9WgYCUAY6S1Xmhljy6dXu0c1FTifvRa5NQ-tt0B78hZ7tgi2G5nAj8Q35uBponCknJTzP_hwxkkrkloQGQeNr1S0PH75HvNL9CfMXqKvZA53jCQ6ay1o5ekr3zhoRTCR4Zz42nNwUrZCD1SAUZTC46j0qs_xwJnqtS6rFStQxYB1SknVRtBSPVdvSN_K-SPqXAkYdR3De9pBwiUTRRWIqN6XMAiYTB6egGgKMb_XdlSU-Ztyky3c0JgB4gTjlHCsJaD1EOKKrmqYLQqOjMTSb_KNZFcO3Qw8cvnPBwikonKeDC77K2lOuaT693xGP4pVgd5HcLDDsVNseDDh23-TL6kzeDiynLuA",
+  "encryptedAt": "2026-12-11T09:15:44.471Z"
+}
