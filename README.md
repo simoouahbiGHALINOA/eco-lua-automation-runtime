@@ -80,3 +80,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-lua-automation-runtime) | [README](https://github.com/simoouahbiGHALINOA/eco-lua-automation-runtime#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-lua-automation-runtime/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🤖 Lua Automation Runtime
+
+**About 🧠:** Lua Automation Runtime is an ECO-SYS project concept for ⚙️ Languages and application stacks, documented in a dedicated repository.
+
+💻 **Website:** [https://simoouahbighalinoa.github.io/eco-lua-automation-runtime/](https://simoouahbighalinoa.github.io/eco-lua-automation-runtime/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🧅
+
+🐺 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
